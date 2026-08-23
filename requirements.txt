@@ -4,7 +4,11 @@ uvicorn==0.52.4
 aiosqlite==0.22.1
 scikit-learn==1.9.0
 joblib==1.5.3
-numpy==2.5.2
+numpy==2.3.5
 streamlit==1.62.0
 plotly==6.9.0
 pandas==3.0.5
+pyright==1.1.411
+pytest==9.1.1
+pytest-asyncio==1.4.0
+httpx==0.28.1
